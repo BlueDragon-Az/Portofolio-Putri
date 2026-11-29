@@ -82,6 +82,44 @@ export const projects: Project[] = [
   },
   {
     number: "03",
+    title: "Try Hack Me - Introduction to Phising",
+    category: "FEATURED PROJECTS",
+    myRole: "Tier 1 SOC Analyst (Simulation)",
+    detailedRole: "Performed alert triage, SIEM log correlation in Splunk, and threat intelligence lookups using TryDetectThis across email and firewall alerts, classifying false positives, documenting blocked phishing attempts, and escalating an allowed credential-harvesting incident.",
+    description: "Conducted SOC alert triage and incident investigation in a simulated enterprise environment, analyzing phishing emails and firewall logs to classify alerts and escalate high-risk threats.",
+    fullDescription: "Conducted end-to-end Tier 1 SOC alert triage and incident investigation in a TryHackMe SOC Simulator environment using Splunk SIEM and threat intelligence tools. Analyzed inbound phishing emails and correlated them with firewall logs to dismiss false-positive HR onboarding alerts, verify blocked malicious shortened URLs, and escalate an active typosquatted Microsoft credential-harvesting incident where outbound traffic was allowed.",
+    tags: [
+      "SOC Analysis",
+      "Splunk",
+      "SIEM",
+      "Phishing Analysis",
+      "Log Correlation",
+      "Incident Response",
+      "Threat Intelligence",
+      "Firewall Logs"
+    ],
+    status: "COMPLETED",
+    images: [
+      "/Introduction to Phising THM/scenario 1 (1).png",
+      "/Introduction to Phising THM/scenario 1 (2).png",
+      "/Introduction to Phising THM/scenario 1 (3).png",
+      "/Introduction to Phising THM/scenario 1 (4).png",
+      "/Introduction to Phising THM/scenario 2 (1).png",
+      "/Introduction to Phising THM/scenario 2 (2).png",
+      "/Introduction to Phising THM/scenario 2 (3).png",
+      "/Introduction to Phising THM/scenario 2 (4).png",
+      "/Introduction to Phising THM/scenario 2 (5).png",
+      "/Introduction to Phising THM/scenario 2 (6).png",
+      "/Introduction to Phising THM/scenario 3 (1).png",
+      "/Introduction to Phising THM/scenario 3 (2).png",
+      "/Introduction to Phising THM/scenario 3 (3).png",
+      "/Introduction to Phising THM/scenario 3 (4).png",
+      "/Introduction to Phising THM/result 1 (1).png",
+      "/Introduction to Phising THM/result 1 (2).png"
+    ]
+  },
+  {
+    number: "04",
     title: "Slang Dictionary",
     category: "FEATURED PROJECTS",
     myRole: "Solo Developer",
@@ -115,7 +153,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    number: "04",
+    number: "05",
     title: "Property Data Management",
     category: "FEATURED PROJECTS",
     myRole: "Solo Developer",
@@ -151,7 +189,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    number: "05",
+    number: "06",
     title: "HBV & HCV Alignmnet",
     category: "FEATURED PROJECTS",
     myRole: "Team Member — Bioinformatics Analysis",
@@ -191,7 +229,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    number: "06",
+    number: "07",
     title: "EDUCATION & EQUAL OPPORTUNITY - Exploring Educational Access in Jakarta",
     category: "OTHER ACADEMIC PROJECTS",
     myRole: "Research and Media Team Member",
@@ -215,7 +253,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    number: "07",
+    number: "08",
     title: "Water Management - Exploring Water Management in Central Jakarta",
     category: "OTHER ACADEMIC PROJECTS",
     myRole: "Research Team Member",
@@ -241,7 +279,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    number: "08",
+    number: "09",
     title: "FAITH & TOLERANCE - Exploring Perspectives on Interfaith Harmony",
     category: "OTHER ACADEMIC PROJECTS",
     myRole: "Research and Media Team Member",
@@ -264,7 +302,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    number: "09",
+    number: "10",
     title: "BOOST CAMP",
     category: "TEACHING EXPERIENCE",
     myRole: "Co-Founder & Linear Algebra Instructor",
@@ -286,7 +324,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    number: "10",
+    number: "11",
     title: "DIGITAL LITERACY TUTORDIGITAL LITERACY TUTOR",
     category: "VOLUNTEER EXPERIENCE",
     myRole: "Volunteer ICT Tutor",
@@ -312,7 +350,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    number: "11",
+    number: "12",
     title: "2025 ICPC Asia Jakarta – Indonesia National Contest",
     category: "COMPETITIONS",
     myRole: "Contestant",
