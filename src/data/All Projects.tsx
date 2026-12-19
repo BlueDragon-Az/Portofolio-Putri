@@ -25,6 +25,7 @@ export const projects: Project[] = [
     tags: [
       "React",
       "TypeScript",
+      "Web Development",
       "Tailwind CSS",
       "REST API",
       "Vite",
@@ -120,6 +121,35 @@ export const projects: Project[] = [
   },
   {
     number: "04",
+    title: "Upsolve the Flag",
+    category: "FEATURED PROJECTS",
+    myRole: "Frontend Developer",
+    detailedRole: "Developed and refined frontend interfaces for a CTF platform, including user profiles, dashboards, scoreboards, and submission history. Focused on UI implementation, interactive components, and presenting competition statistics and user progress.",
+    description: "A CTF platform that helps users revisit unsolved Capture the Flag challenges, document their approaches, and learn from the process of finding solutions.",
+    fullDescription: "Upsolve the Flag is a platform designed to help users revisit CTF challenges they could not solve during competitions and work through them afterward. It provides a space to document challenge details, record solution approaches, and organize write-ups for future reference. The platform also includes user profiles, competition scoreboards, and submission history to present user activity and competition progress.",
+    tags: [
+      "CTF Platform",
+      "Secure Programming",
+      "Web Development",
+      "PHP",
+      "HTML",
+      "JavaScript",
+      "CSS"
+    ],
+    status: "IN DEVELOPMENT",
+    images: [
+      "/Upsolve the Flag/1.png",
+      "/Upsolve the Flag/2.png",
+      "/Upsolve the Flag/3.png",
+      "/Upsolve the Flag/4.png",
+      "/Upsolve the Flag/5.png",
+      "/Upsolve the Flag/6.png",
+      "/Upsolve the Flag/7.png",
+      "/Upsolve the Flag/8.png",
+    ]
+  },
+  {
+    number: "05",
     title: "Slang Dictionary",
     category: "FEATURED PROJECTS",
     myRole: "Solo Developer",
@@ -153,7 +183,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    number: "05",
+    number: "06",
     title: "Property Data Management",
     category: "FEATURED PROJECTS",
     myRole: "Solo Developer",
@@ -189,7 +219,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    number: "06",
+    number: "07",
     title: "HBV & HCV Alignmnet",
     category: "FEATURED PROJECTS",
     myRole: "Team Member — Bioinformatics Analysis",
@@ -229,7 +259,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    number: "07",
+    number: "08",
     title: "EDUCATION & EQUAL OPPORTUNITY - Exploring Educational Access in Jakarta",
     category: "OTHER ACADEMIC PROJECTS",
     myRole: "Research and Media Team Member",
@@ -253,7 +283,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    number: "08",
+    number: "09",
     title: "Water Management - Exploring Water Management in Central Jakarta",
     category: "OTHER ACADEMIC PROJECTS",
     myRole: "Research Team Member",
@@ -279,7 +309,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    number: "09",
+    number: "10",
     title: "FAITH & TOLERANCE - Exploring Perspectives on Interfaith Harmony",
     category: "OTHER ACADEMIC PROJECTS",
     myRole: "Research and Media Team Member",
@@ -302,7 +332,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    number: "10",
+    number: "11",
     title: "BOOST CAMP",
     category: "TEACHING EXPERIENCE",
     myRole: "Co-Founder & Linear Algebra Instructor",
@@ -324,7 +354,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    number: "11",
+    number: "12",
     title: "DIGITAL LITERACY TUTORDIGITAL LITERACY TUTOR",
     category: "VOLUNTEER EXPERIENCE",
     myRole: "Volunteer ICT Tutor",
@@ -350,7 +380,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    number: "12",
+    number: "13",
     title: "2025 ICPC Asia Jakarta – Indonesia National Contest",
     category: "COMPETITIONS",
     myRole: "Contestant",

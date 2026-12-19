@@ -69,11 +69,11 @@ function Dashboard() {
             </p>
 
             <div className="mt-6 max-w-3xl border-l border-[#07eaff] pl-4 leading-7 text-[#C2C2C2]">
-              Cyber Security undergraduate with practical experience in cybersecurity, software development, 
+              Cyber Security undergraduate with hands-on experience in cybersecurity, software development, 
               <br />
-              and competitive programming. Aspiring SOC Analyst focused on network security, 
+              and competitive programming. Passionate about exploring security vulnerabilities,  
               <br />
-              incident detection, log analysis, and secure software development.
+              solving technical challenges, and building secure software.
             </div>
 
             <div className="mt-10 font-mono text-sm text-[#17E58F]">
